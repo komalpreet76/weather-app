@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather</title>
+
+    <link rel="stylesheet" href="weather.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+<video id="bgVideo" autoplay muted loop>
+    <source src="videos/rainy.mp4" type="video/mp4">
+</video>
+    <h1>Weather</h1>
+
+    <div class="search-box">
+
+        <i class="fa-solid fa-location-dot"></i>
+
+        <input
+        type="text"
+        id="cityInput"
+        placeholder="Search City">
+
+        <button id="searchBtn">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+    </div>
+
+    <section class="hero">
+
+
+        
+
+        <div class="temp" id="temp">--°</div>
+
+        <div class="city" id="city">Search a City</div>
+
+        <div class="status" id="status">
+            Weather Status
+        </div>
+
+    </section>
+
+    <section class="days" id="forecast">
+
+    </section>
+
+    <script src="weather.js"></script>
+
+</body>
+</html>
